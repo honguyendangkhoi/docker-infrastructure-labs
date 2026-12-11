@@ -8,8 +8,6 @@ A hands-on infrastructure project demonstrating how to containerize and deploy a
 
 <img width="842" height="361" alt="image" src="https://github.com/user-attachments/assets/717dfa9e-8daa-4338-be15-dfd1ee580ebb" />
 
-![Task Manager Application](docs/images/task-manager.png)
-
 ## 🚀 Project Overview
 
 This project is a simple Task Manager web application built with Node.js and PostgreSQL, deployed in a multi-container environment using Docker Compose.
