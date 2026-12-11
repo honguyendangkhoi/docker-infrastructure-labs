@@ -1,0 +1,9 @@
+FROM postgres:16-alpine
+
+WORKDIR /app
+
+ARG DEFAULT_PORT=5432
+
+EXPOSE $DEFAULT_PORT
+
+CMD [""]
